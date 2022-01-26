@@ -1,2 +1,2 @@
 1. [Home](https://github.com/<Ziggyss>/kairos-to-do/wiki)
-+[<FirstPageName>](https://github.com/<Ziggyss>/<kairos-to-do>/wiki<FirstPageName>)
++[<Test>](https://github.com/<Ziggyss>/<kairos-to-do>/wiki<Test>)
